@@ -1,4 +1,3 @@
-_Desafío 2 _
 
 1. ¿Qué es la programación orientada a objetos?**
 
